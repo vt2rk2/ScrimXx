@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sx-bg: #050816;
+  --sx-panel: #070b16;
+  --sx-border: rgba(148, 163, 184, 0.35);
+}
+
+body {
+  @apply text-white;
+  background-color: var(--sx-bg);
+}
+
+.body-bg {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(56,189,248,0.12) 0, transparent 60%),
+    radial-gradient(circle at bottom right, rgba(139,92,246,0.18) 0, transparent 55%),
+    #020617;
+}
+
+/* generic card */
+.card-neon {
+  background: radial-gradient(circle at top left, rgba(139,92,246,0.13), transparent 55%),
+              radial-gradient(circle at bottom right, rgba(56,189,248,0.12), transparent 55%),
+              rgba(15,23,42,0.96);
+  border: 1px solid rgba(148,163,184,0.35);
+  box-shadow:
+    0 0 0 1px rgba(15,23,42,0.8),
+    0 18px 40px rgba(15,23,42,0.9);
+}
+
+/* SX logo avatar */
+.sx-avatar {
+  @apply inline-flex items-center justify-center rounded-xl font-black tracking-tight;
+  background: conic-gradient(from 190deg, #ecfeff, #22d3ee, #4f46e5, #a855f7, #ecfeff);
+  color: #020617;
+}
+
+/* Netflix-like horizontal strip */
+.sx-strip {
+  @apply flex gap-4 overflow-x-auto pb-1;
+}
+.sx-strip::-webkit-scrollbar {
+  height: 6px;
+}
+.sx-strip::-webkit-scrollbar-thumb {
+  background: rgba(148,163,184,0.5);
+  border-radius: 999px;
+}
+
+/* animated loading splash */
+.sx-loading-backdrop {
+  background:
+    radial-gradient(circle at top, rgba(56,189,248,0.16) 0, transparent 55%),
+    radial-gradient(circle at bottom, rgba(139,92,246,0.2) 0, transparent 60%),
+    #020617;
+}
+
+.sx-pulse-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: linear-gradient(to right, #22d3ee, #a855f7);
+  box-shadow: 0 0 12px rgba(56,189,248,0.8);
+}
